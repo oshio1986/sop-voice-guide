@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f8f3;
+  --color-ink: #182b23;
+  --color-muted: #52685e;
+  --color-line: #dce5dd;
+  --color-pine: #18553e;
+  --color-mint: #e1efdd;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: Inter, "Hiragino Sans", "Noto Sans CJK JP", Meiryo, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid #388168;
+  outline-offset: 4px;
+}
